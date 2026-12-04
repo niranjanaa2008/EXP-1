@@ -2,7 +2,7 @@
 
 | **Name:** | Niranjanaa CT | **Reg. No.:** |26012848  |
 |---|---|---|---|
-| **Date:** |04.12.2026| **Batch / Section:** | |
+| **Date:** |04.12.2026| **Batch / Section:** |26ODJ102 |
 
 ---
 
